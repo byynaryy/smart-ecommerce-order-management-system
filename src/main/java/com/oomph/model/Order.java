@@ -33,6 +33,10 @@ public class Order {
     }
 
     public void setStatus(OrderStatus status) {
+        if (status == null) {
+            throw new IllegalArgumentException("Order status is required");
+        }
+
         this.status = status;
     }
 
