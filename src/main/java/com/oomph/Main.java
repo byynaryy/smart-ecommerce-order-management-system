@@ -13,5 +13,8 @@ public class Main {
         Product phone = new Product( "Phone", 59999, 20);
         Product keyboard = new Product( "Keyboard", 4999, 15);
 
+        products.add(laptop);
+        products.add(phone);
+        products.add(keyboard);
     }
 }
