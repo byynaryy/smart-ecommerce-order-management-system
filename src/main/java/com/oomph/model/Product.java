@@ -21,6 +21,10 @@ public class Product {
             throw new IllegalArgumentException("Available stock can not be negative");
         }
 
+        if(productId < 0) {
+            throw new IllegalArgumentException("Product id can not be negative");
+        }
+
         this.name = name;
         this.priceInCents = priceInCents;
         this.availableStock = availableStock;
