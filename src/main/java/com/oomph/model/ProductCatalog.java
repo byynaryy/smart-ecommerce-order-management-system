@@ -20,4 +20,14 @@ public class ProductCatalog {
             System.out.println("_______________________________________________");
         }
     }
+
+    public Product findProductById(long productId) {
+        for (Product product : products) {
+            if (product.getProductId() == productId) {
+                return product;
+            }
+        }
+
+        return null;
+    }
 }
