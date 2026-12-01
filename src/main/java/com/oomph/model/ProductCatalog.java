@@ -10,6 +10,10 @@ public class ProductCatalog {
             throw new IllegalArgumentException("Product cannot be null");
         }
 
+        if (findProductById(product.getProductId()) != null) {
+            throw new IllegalArgumentException("Product ID already exists");
+        }
+
         products.add(product);
     }
 
