@@ -6,6 +6,10 @@ public class ProductCatalog {
     private final ArrayList<Product> products = new ArrayList<>();
 
     public void addProduct(Product product) {
+        if (product == null) {
+            throw new IllegalArgumentException("Product cannot be null");
+        }
+
         products.add(product);
     }
 
@@ -30,4 +34,6 @@ public class ProductCatalog {
 
         return null;
     }
+
+
 }
