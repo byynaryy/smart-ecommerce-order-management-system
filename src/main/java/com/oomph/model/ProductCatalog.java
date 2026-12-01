@@ -8,4 +8,16 @@ public class ProductCatalog {
     public void addProduct(Product product) {
         products.add(product);
     }
+
+    public void displayProducts() {
+        if(products.isEmpty()) {
+            System.out.println("No products available in the catalog");
+            return;
+        }
+
+        for(Product product: products) {
+            product.displayProductDetails();
+            System.out.println("_______________________________________________");
+        }
+    }
 }
