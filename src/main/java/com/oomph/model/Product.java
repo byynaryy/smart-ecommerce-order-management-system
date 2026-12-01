@@ -3,6 +3,7 @@ package com.oomph.model;
 public class Product {
     private static int productCount = 0;
 
+    private long productId;
     private String name;
     private long priceInCents;
     private int availableStock;
