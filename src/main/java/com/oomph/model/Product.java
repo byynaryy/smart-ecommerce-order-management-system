@@ -49,6 +49,10 @@ public class Product {
         return productCount;
     }
 
+    public long getProductId() {
+        return productId;
+    }
+
     public boolean reduceStock(int quantity) {
         if (quantity <= 0 || quantity > availableStock) {
             return false;
