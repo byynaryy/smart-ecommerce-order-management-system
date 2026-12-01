@@ -25,6 +25,7 @@ public class Product {
             throw new IllegalArgumentException("Product id can not be negative");
         }
 
+        this.productId = productId;
         this.name = name;
         this.priceInCents = priceInCents;
         this.availableStock = availableStock;
