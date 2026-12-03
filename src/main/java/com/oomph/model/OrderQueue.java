@@ -4,4 +4,12 @@ import java.util.LinkedList;
 
 public class OrderQueue {
     LinkedList<Order> pendingOrders = new LinkedList<>();
+
+    public void addOrder(Order order) {
+        if (order == null) {
+            throw new IllegalArgumentException("Order cannot be null");
+        }
+
+        pendingOrders.addLast(order);
+    }
 }
