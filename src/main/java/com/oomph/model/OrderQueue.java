@@ -16,4 +16,8 @@ public class OrderQueue {
     public Order processNextOrder() {
         return pendingOrders.pollFirst();
     }
+
+    public Order getNextOrder() {
+        return pendingOrders.peekFirst();
+    }
 }
