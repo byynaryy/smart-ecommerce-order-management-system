@@ -24,4 +24,8 @@ public class OrderQueue {
     public boolean isEmpty() {
         return pendingOrders.isEmpty();
     }
+
+    public int getQueueSize() {
+        return pendingOrders.size();
+    }
 }
