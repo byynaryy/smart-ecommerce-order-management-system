@@ -20,4 +20,8 @@ public class OrderQueue {
     public Order getNextOrder() {
         return pendingOrders.peekFirst();
     }
+
+    public boolean isEmpty() {
+        return pendingOrders.isEmpty();
+    }
 }
