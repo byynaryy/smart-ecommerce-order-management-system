@@ -11,7 +11,7 @@ public class OrderQueue {
             throw new IllegalArgumentException("Order cannot be null");
         }
 
-        pendingOrders.addLast(order);
+        pendingOrders.add(order);
     }
 
     public Order processNextOrder() {
