@@ -1,9 +1,10 @@
 package com.oomph.model;
 
 import java.util.LinkedList;
+import java.util.Queue;
 
 public class OrderQueue {
-    LinkedList<Order> pendingOrders = new LinkedList<>();
+    private final Queue<Order> pendingOrders = new LinkedList<>();
 
     public void addOrder(Order order) {
         if (order == null) {
