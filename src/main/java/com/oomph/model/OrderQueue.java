@@ -14,7 +14,7 @@ public class OrderQueue {
         pendingOrders.add(order);
     }
 
-    public Order processNextOrder() {
+    public Order pollNextOrder() {
         return pendingOrders.pollFirst();
     }
 
