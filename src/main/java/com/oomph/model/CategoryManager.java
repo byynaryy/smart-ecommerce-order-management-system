@@ -5,4 +5,12 @@ import java.util.Set;
 
 public class CategoryManager {
     private final Set<String> categories = new HashSet<>();
+
+    public void addCategory(String category) {
+        if(category == null) {
+            throw new IllegalArgumentException("Category can not be null");
+        }
+
+        categories.add(category);
+    }
 }
