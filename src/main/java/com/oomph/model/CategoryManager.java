@@ -13,4 +13,9 @@ public class CategoryManager {
 
         categories.add(category);
     }
+
+    public void removeCategory(String category) {
+        categories.remove(category);
+    }
+
 }
