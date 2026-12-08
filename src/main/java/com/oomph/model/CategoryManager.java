@@ -14,8 +14,8 @@ public class CategoryManager {
         return categories.add(category);
     }
 
-    public void removeCategory(String category) {
-        categories.remove(category);
+    public boolean removeCategory(String category) {
+        return categories.remove(category);
     }
 
     public boolean containsCategory(String category) {
