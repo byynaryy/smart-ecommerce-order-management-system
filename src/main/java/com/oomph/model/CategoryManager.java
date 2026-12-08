@@ -21,4 +21,10 @@ public class CategoryManager {
     public boolean containsCategory(String category) {
         return categories.contains(category);
     }
+
+    public void displayCategories() {
+        for (String category : categories) {
+            System.out.println(category +" ");
+        }
+    }
 }
