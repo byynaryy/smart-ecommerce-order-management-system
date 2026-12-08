@@ -18,4 +18,7 @@ public class CategoryManager {
         categories.remove(category);
     }
 
+    public boolean containsCategory(String category) {
+        return categories.contains(category);
+    }
 }
