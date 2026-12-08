@@ -6,12 +6,12 @@ import java.util.Set;
 public class CategoryManager {
     private final Set<String> categories = new HashSet<>();
 
-    public void addCategory(String category) {
+    public boolean addCategory(String category) {
         if(category == null || category.isBlank()) {
             throw new IllegalArgumentException("Category can not be null");
         }
 
-        categories.add(category);
+        return categories.add(category);
     }
 
     public void removeCategory(String category) {
