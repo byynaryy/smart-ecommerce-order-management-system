@@ -8,23 +8,35 @@ public class CategoryManager {
 
     public boolean addCategory(String category) {
         if(category == null || category.isBlank()) {
-            throw new IllegalArgumentException("Category can not be null");
+            throw new IllegalArgumentException("Category can not be null or blank");
         }
 
-        return categories.add(category);
+        return categories.add(category.trim().toLowerCase());
     }
 
     public boolean removeCategory(String category) {
-        return categories.remove(category);
+        if (category == null || category.isBlank()) {
+            return false;
+        }
+        return categories.remove(category.trim().toLowerCase());
     }
 
     public boolean containsCategory(String category) {
-        return categories.contains(category);
+        if (category == null || category.isBlank()) {
+            return false;
+        }
+
+        return categories.contains(category.trim().toLowerCase());
     }
 
     public void displayCategories() {
+        if (categories.isEmpty()) {
+            System.out.println("No categories available.");
+            return;
+        }
+
         for (String category : categories) {
-            System.out.println(category +" ");
+            System.out.println(category);
         }
     }
 
