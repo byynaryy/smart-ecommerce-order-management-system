@@ -7,7 +7,7 @@ public class CategoryManager {
     private final Set<String> categories = new HashSet<>();
 
     public void addCategory(String category) {
-        if(category == null) {
+        if(category == null || category.isBlank()) {
             throw new IllegalArgumentException("Category can not be null");
         }
 
