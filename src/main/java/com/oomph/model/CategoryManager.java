@@ -27,4 +27,8 @@ public class CategoryManager {
             System.out.println(category +" ");
         }
     }
+
+    public int getCategoryCount() {
+        return categories.size();
+    }
 }
