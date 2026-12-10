@@ -1,9 +1,11 @@
 package com.oomph.model;
 
 import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.Map;
 
 public class ProductCatalog {
-    private final ArrayList<Product> products = new ArrayList<>();
+    private final Map<Long, Product> products = new HashMap<>();
 
     public void addProduct(Product product) {
         if (product == null) {
