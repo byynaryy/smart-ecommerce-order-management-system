@@ -25,7 +25,7 @@ public class ProductCatalog {
             return;
         }
 
-        for(Product product: products) {
+        for(Product product: products.values()) {
             product.displayProductDetails();
             System.out.println("_______________________________________________");
         }
