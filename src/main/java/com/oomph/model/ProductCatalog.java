@@ -7,7 +7,7 @@ import java.util.Map;
 public class ProductCatalog {
     private final Map<Long, Product> products = new HashMap<>();
 
-    public void addProduct(Product product) {
+    public boolean addProduct(Product product) {
         if (product == null) {
             throw new IllegalArgumentException("Product cannot be null");
         }
@@ -16,7 +16,7 @@ public class ProductCatalog {
             throw new IllegalArgumentException("Product ID already exists");
         }
 
-        products.add(product);
+        return products.putIfAbsent(product.getProductId(), product) == null;
     }
 
     public void displayProducts() {
