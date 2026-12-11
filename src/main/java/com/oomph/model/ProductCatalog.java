@@ -38,4 +38,8 @@ public class ProductCatalog {
     public boolean removeProductById(long productId) {
         return products.remove(productId) != null;
     }
+
+    public int getProductCount() {
+        return products.size();
+    }
 }
