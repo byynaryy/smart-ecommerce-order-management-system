@@ -36,13 +36,6 @@ public class ProductCatalog {
     }
 
     public boolean removeProductById(long productId) {
-        for (int i = 0; i < products.size(); i++) {
-            if (products.get(i).getProductId() == productId) {
-                products.remove(i);
-                return true;
-            }
-        }
-
-        return false;
+        return products.remove(productId) != null;
     }
 }
