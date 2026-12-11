@@ -32,13 +32,7 @@ public class ProductCatalog {
     }
 
     public Product findProductById(long productId) {
-        for (Product product : products) {
-            if (product.getProductId() == productId) {
-                return product;
-            }
-        }
-
-        return null;
+        return products.get(productId);
     }
 
     public boolean removeProductById(long productId) {
